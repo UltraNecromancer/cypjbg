@@ -1,0 +1,17 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+[server]
+address = "127.0.0.1"
+maxUploadSize = 20
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#116657"
+backgroundColor = "#FAF8F1"
+secondaryBackgroundColor = "#EEEEE4"
+textColor = "#173A39"

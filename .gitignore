@@ -1,0 +1,16 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+__pycache__/
+.pytest_cache/
+.pytest*/
+test-temp*/
+.venv/
+build/
+dist/
+*.egg-info/
+*.pyc
+*.joblib
+*.keras
+outputs/
+data/private/
+.env
+.ipynb_checkpoints/
